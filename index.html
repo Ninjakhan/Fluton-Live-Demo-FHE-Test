@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluton - Confidential Cross-Chain Liquidity Layer</title>
+    <style>
+        /* Fluton-inspired colors: Dark backgrounds, gradients (purple-black), neon accents */
+        :root {
+            --primary-bg: #0a0a0a;
+            --secondary-bg: #1a0d2e;
+            --accent-purple: #8b5cf6;
+            --accent-neon: #a855f7;
+            --text-light: #ffffff;
+            --text-muted: #a1a1aa;
+            --gradient: linear-gradient(135deg, #0a0a0a 0%, #1a0d2e 50%, #2a0f4a 100%);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: var(--gradient);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 60px 0;
+        }
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            background: linear-gradient(45deg, var(--accent-purple), var(--accent-neon));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+        .subtitle {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            color: var(--text-muted);
+            margin-bottom: 40px;
+        }
+        section {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .project-desc {
+            background: rgba(26, 13, 46, 0.5);
+            border: 1px solid var(--accent-purple);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            backdrop-filter: blur(10px);
+        }
+        .project-desc h2 {
+            color: var(--accent-neon);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        .project-desc p {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+        .demo-section {
+            background: rgba(10, 10, 10, 0.8);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+        }
+        .demo-section h2 {
+            color: var(--accent-purple);
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+        .demo-box {
+            background: rgba(138, 92, 246, 0.1);
+            border: 2px solid var(--accent-purple);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .demo-input {
+            width: 100%;
+            padding: 15px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid var(--accent-neon);
+            border-radius: 10px;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+        .demo-input::placeholder {
+            color: var(--text-muted);
+        }
+        .demo-btn {
+            background: linear-gradient(45deg, var(--accent-purple), var(--accent-neon));
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .demo-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(139, 92, 246, 0.5);
+        }
+        .demo-result {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(0,255,0,0.1);
+            border-radius: 10px;
+            border-left: 4px solid #00ff00;
+            display: none;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid var(--accent-purple);
+            margin-top: 60px;
+        }
+        .footer-info {
+            font-size: 1.2rem;
+            color: var(--accent-neon);
+        }
+        .social-link {
+            color: var(--accent-purple);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .social-link:hover {
+            text-decoration: underline;
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            header {
+                padding: 40px 0;
+            }
+            .demo-box {
+                padding: 20px;
+            }
+        }
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .project-desc, .demo-section {
+            animation: fadeIn 1s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fluton</h1>
+            <p class="subtitle">The first confidential, intent-centric cross-chain liquidity layer.</p>
+        </header>
+
+        <section class="project-desc">
+            <h2>About Fluton Project</h2>
+            <p>Fluton is a pioneering blockchain protocol that brings full privacy to DeFi using Fully Homomorphic Encryption (FHE).</p>
+            <p>It enables encrypted transactions across chains, protecting user intents like swaps, bridges, and payments from MEV bots and observers.</p>
+            <p>Powered by FHE coprocessors from Zama and Fhenix, Fluton processes computations on encrypted data, ensuring confidentiality while maintaining composability.</p>
+            <p>Key features include private liquidity provision, AI-optimized vaults, and seamless cross-chain operations without exposing balances or strategies.[web:1][page:0]</p>
+        </section>
+
+        <section class="demo-section">
+            <h2>Live Demo: Encrypted Swap Simulator</h2>
+            <div class="demo-box">
+                <input type="text" class="demo-input" id="amount" placeholder="Enter amount (e.g., 100 USDC)">
+                <select class="demo-input" id="tokenFrom" style="margin-bottom: 15px;">
+                    <option value="USDC">USDC</option>
+                    <option value="ETH">ETH</option>
+                    <option value="BTC">BTC</option>
+                </select>
+                <select class="demo-input" id="tokenTo">
+                    <option value="ETH">ETH</option>
+                    <option value="USDC">USDC</option>
+                    <option value="wstETH">wstETH</option>
+                </select>
+                <br>
+                <button class="demo-btn" onclick="simulateSwap()">Execute Encrypted Swap</button>
+                <div id="result" class="demo-result">
+                    <strong>✅ Swap Executed!</strong><br>
+                    Encrypted: Your <span id="fromToken"></span> → <span id="toToken"></span><br>
+                    Status: Confidential cross-chain transfer completed via FHE relayers.
+                </div>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">This demo simulates Flinton's encrypted intent processing. In real app, data stays encrypted end-to-end.</p>
+        </section>
+
+        <footer>
+            <div class="footer-info">
+                Created by <strong>Mobin</strong><br>
+                Follow on X: <a href="https://x.com/yourusername" target="_blank" class="social-link">@Cryptoamobin11</a><br>
+                Thanks!
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function simulateSwap() {
+            const amount = document.getElementById('amount').value || '100';
+            const fromToken = document.getElementById('tokenFrom').value;
+            const toToken = document.getElementById('tokenTo').value;
+            document.getElementById('fromToken').textContent = amount + ' ' + fromToken;
+            document.getElementById('toToken').textContent = toToken;
+            document.getElementById('result').style.display = 'block';
+            document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
